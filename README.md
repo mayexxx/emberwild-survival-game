@@ -4,6 +4,6 @@
 
 # Emberwild
 
-Gather resources, build a camp, and survive five days in an offline wilderness. Defend yourself against wolves at night and wary boars by day.
+Gather supplies, build a camp, and survive five days in a changing wilderness. Harvest trees, stone and food, cook at the fire, and defend against wolves and boars.
 
-Serve `game/` with a local static server and open `index.html` in a desktop browser. Move with WASD, aim and attack with the mouse, interact with E, eat with F, open the build menu with B, and open the backpack with Tab. Use number keys to select the hotbar, P to pause, and R to restart.
+Open `game/index.html` through a local static server. Press Enter to begin. Move with WASD and click nearby targets to gather or attack. Use B and number keys to build, Tab to inspect the pack, number keys to select a slot, F to eat, E to use nearby camp facilities, P to pause, and R to restart.
